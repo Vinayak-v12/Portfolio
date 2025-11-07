@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-Poppins: "Poppins", sans-serif; 
+}
+body{
+
+    font-family: "Poppins",sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+#carousel::-webkit-scrollbar {
+  display: none;
+}
+
+#carousel {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.hamburger{
+  height:24px;
+  width:24px;
+  position: relative;
+  cursor: pointer;
+}
+.hamburger-top,
+.hamburger-middle,
+.hamburger-buttom{
+  transform: translateY(0px);
+  background-color: black;
+  width:24px;
+  height:2px;
+  transition-property: transform;
+  transition-duration: 0.4s;
+  transition-timing-function: ease-in-out;
+  
+}
+.hamburger-middle{
+   transform: translateY(7px);
+}
+.hamburger-buttom{
+   transform: translateY(14px);
+}
+
+.open .hamburger-top{
+  transform: rotate(45deg) translateX(3px);
+  transform-origin: left; 
+}
+.open .hamburger-middle{
+  opacity: 0;
+}
+.open .hamburger-buttom{
+transform: rotate(-45deg) translateY(12px) translatex(-9px);
+transform-origin: left; 
+  
+}

@@ -1,0 +1,351 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinayak | Java Backend Developer</title>
+  <link href="/src/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav id="hero">
+    <div class="flex justify-around p-12 text-center relative">
+    
+    <div class="text-2xl font-bold md:text-3xl">Vinayak</div>
+    
+    <div class="hidden md:flex space-x-12">
+    <a href="#about" class="text-2xl hover:text-gray-500 hover:underline underline-offset-7">About</a>
+    <a href="#Skills" class="text-2xl hover:text-gray-500 hover:underline underline-offset-7">Skills</a>
+    <a href="#Project" class="text-2xl hover:text-gray-500 hover:underline underline-offset-7">Projects</a>
+    <a href="#Contact" class="text-2xl hover:underline underline-offset-7 hover:gray-500">Contact</a>
+    </div>
+    <!--hamburger-->
+    <div id="menu-btn" class="hamburger md:hidden">
+      <div class="hamburger-top"></div>
+      <div class="hamburger-middle"></div>
+      <div class="hamburger-buttom"></div>
+    </div>
+
+  </div>
+  <!--mobile view-->
+    <div id="mobile" class="hidden shadow-xl/100 opacity-90 mobile-nav max-w-xl  absolute bg-gray-100 left-6 right-6 flex flex-col space-y-6 p-5 items-center rounded-lg md:hidden">
+    <a href="#about" class="text-xl hover:text-gray-500 hover:underline underline-offset-7">About</a>
+    <a href="#Skills" class="text-xl hover:text-gray-500 hover:underline underline-offset-7">Skills</a>
+    <a href="#Project" class="text-xl hover:text-gray-500 hover:underline underline-offset-7">Projects</a>
+    <a href="#Contact" class="text-xl hover:underline underline-offset-7 hover:gray-500">Contact</a>
+      
+
+    </div>
+  </nav>
+  <!--hero-->
+  <section >
+    <div class="flex flex-col items-center space-y-12 mt-32 max-w-md mx-auto md:space-y-0 md:flex-row justify-center md:space-x-12 md:max-w-4xl">
+      <!--image-->
+      <div>
+        <img src="/img/profile.jpg" class="w-xs h-xs md:w-md md:h-md rounded-full">
+      </div>
+      <!--right-->
+      <div class="w-100 p-6">
+        <!--text-->
+        <div class="flex flex-col text-center">
+          <p class="text-md text-gray-700">Hello I am</p>
+          <h1 class="font-bold text-5xl">Vinayak</h1>
+          <h2 class="text-gray-500 text-3xl">Java Backend Developer</h2>
+        </div>
+        <!--buttons-->
+        <div class="flex justify-between text-center mt-6">
+          <a href="/img/Vinayaga Subramaniam V.pdf" download class="w-40 px-6 py-3 shadow-xl  text-black bg-white border-2 border-gray-300 hover:bg-gray-300 hover:scale-110 transition duration-300 rounded-full">Download CV</a>
+          <a href="mailto:vinayak.120820@gmail.com" class="w-40 px-6 py-3 shadow-xl text-white bg-black border-2 rounded-full hover:bg-gray-800 hover:scale-110 transition duration-300">Contact</a>
+        </div>
+        <!--socila-->
+        <div class="flex justify-center space-x-6  mt-3">
+          <a href="https://www.linkedin.com/in/vinayaga-subramaniam-v-993031378/"><img src="/img/linkedin.png" class="w-10 h-10"></a>
+          <a href="https://github.com/Vinayak-v12"><img src="/img/github.png" class="w-10 h-10"></a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!--about-->
+  <section id="about">
+    <!--headi-->
+    <div class="text-center mt-32">
+      <h4 class="text-sm text-gray-500">Get to know more</h4>
+      <h1 class="font-bold text-4xl">About Me</h1>
+    </div>
+    <!--content-->
+    <div class="flex flex-col mb-30 items-center space-y-12 max-w-7xl mx-auto mt-32 md:space-y-0 md:flex-row md:space-x-20">
+      <!--imga-->
+      <div class="flex items-center justify-center w-sm h-sm p-1 md:w-full md:h-full">
+        <img src="/img/softwarelogo.svg" class="rounded-xl">
+      </div>
+      <!--right-->
+      <div class="flex flex-col">
+        <!--item1-->
+        <div class="flex space-x-12 p-6">
+          <div class="w-50 h-40 border-2 rounded-xl text-center md:w-90 md:h-40">
+            <div class="flex flex-col items-center p-6 text-center">
+              <img src="/icons/leetcode/leetcode.png" class="w-10 h-10">
+              <h1 class="font-bold">Competitive Coding</h1>
+              <p class="text-xs text-gray-500">Solved 100+ problems in LeetCode</p>
+            </div>
+          </div>
+        <div class="w-50 h-40 border-2 rounded-xl text-center md:w-90 md:h-40">
+          <div class="flex flex-col items-center p-6">
+              <img src="/img/experience.png" class="w-10 h-10">
+              <h1 class="font-bold">Education</h1>
+              <p class="text-xs text-gray-500">B.E - Mechanical Engineering</p>
+              <p class="text-xs text-gray-500">CGPA - 8.29</p>
+            </div>
+        </div>
+        </div>
+        <!--item2-->
+        <div class="text-center max-w-sm mx-auto md:max-w-full">
+          <p class="text-gray-500 font-sm">
+            I’m a Java Backend Developer passionate about building reliable APIs and scalable systems. 
+            I enjoy converting ideas into functional projects
+             and continuously improving my skills in Spring Boot, databases,
+              and backend architecture.
+          </p>
+        </div>
+
+
+      </div>
+
+
+    </div>
+    <div class="md:block hidden absolute md:w-10 md:h-10 md:right-2">
+    <a href="#Skills" >
+    <img src="/img/arrow.png">
+    </a>
+    </div>
+
+  </section>
+  <!--skill-->
+  <section id="Skills" >
+    <!--headi-->
+    <div class="text-center mt-40">
+      <h4 class="text-sm text-gray-500">Explore my skills</h4>
+      <h1 class="font-bold text-4xl">Skills</h1>
+    </div>
+
+    <div class="flex flex-col items-stretch space-y-6 mt-32 mb-30 max-w-md mx-auto md:max-w-7xl md:space-y-0 md:flex-row md:space-x-6">
+      <div class="border-2 rounded-lg w-full md:w-1/2 text-center">
+        <h2 class="font-bold text-3xl text-gray-400 p-6">Frontend skills</h2>
+
+        <div class="flex flex-wrap p-6">
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/html/html.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">HTML</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/css/css.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">CSS</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/tailwindcss/tailwindcss.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Tailwindcss</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/vite.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Vite</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/javascript/javascript.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Javascript</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          
+          
+          
+
+        </div>
+
+      </div>
+     <!--box2-->
+      <div class="border-2 rounded-lg  w-full md:w-1/2 text-center">
+        <h2 class="font-bold text-3xl text-gray-400 p-6">Backend skills</h2>
+
+        <div class="flex flex-wrap p-6">
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/java/java.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Java</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/spring/spring.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">spring</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/hibernate/hibernate.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Hibernate</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/mysql/mysql.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">MySQL</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/postgresql/postgresql.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">PostgreSQL</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/redis/redis.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Redis</h1>
+              <p class="text-gray-600 text-md">Beginner (pub/sub)</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/docker/docker.webp" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Docker</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          <article class="flex justify-center items-center w-1/2 p-3">
+            <img src="/icons/postman/postman.svg" class="w-10 h-10">
+            <div>
+              <h1 class="font-bold text-xl">Postman</h1>
+              <p class="text-gray-600 text-md">Proficient</p>
+            </div>
+          </article>
+          
+        </div>
+
+      </div>
+    </div>
+    <div class="md:block hidden absolute md:w-10 md:h-10 md:right-2">
+    <a href="#Project" >
+    <img src="/img/arrow.png">
+    </a>
+    </div>
+  </section>
+  <!---->
+  <section id="Project">
+    <div class="text-center mt-40">
+      <p class="text-gray-500 text-md">Browse my Recent</p>
+      <h1 class="font-bold text-4xl">Projects</h1>
+    </div>
+  <div id="carousel" class="flex gap-4 overflow-x-auto max-w-lg md:max-w-2xl rounded-lg  mt-30 mx-auto  scroll-smooth shadow-inner-sides cursor-grab p-4 select-none">
+     <!--project 1-->
+  <div class="flex-shrink-0 w-60 h-90 md:w-90 md:h-120 border-2 bg-gray-100  shadow-lg shadow-black rounded-2xl flex flex-col space-y-6 items-center justify-center text-xl font-bold hover:scale-105 hover:shadow-xl transition-all duration-300">
+    <img src="/icons/spring/spring.svg" class="w-40 h-35 md:w-80 md:h-70 rounded-lg">
+    <h1 class="items-center text-lg md:text-xl font-bold text-center">Custom DI</h1>
+    <div class="flex space-x-6">
+    <a href="https://github.com/Vinayak-v12/Custom-Ioc-container" class="w-30 px-1 py-2 border-2 border-gray-500  rounded-full text-center text-sm">Github</a>
+    </div>
+  </div>
+  
+    <!--project 2-->
+  <div class="flex-shrink-0 w-60 h-90 md:w-90 md:h-120 border-2 bg-gray-100 shadow-lg shadow-black rounded-2xl flex flex-col space-y-6 items-center justify-center text-xl font-bold hover:scale-105 hover:shadow-xl transition-all duration-300">
+    <img src="/img/webapp.png" class="w-40 h-35 md:w-80 md:h-70 rounded-lg">
+    <h1 class="items-center text-lg md:text-xl font-bold text-center">E-commerce Web App</h1>
+    <div class="flex flex-col space-y-3 md:flex-row md:space-y-0  md:space-x-6">
+    <a href="https://github.com/Vinayak-v12/E-Commerce-Webapp" class="w-30 px-1 py-2 border-2 border-gray-500  rounded-full text-center text-sm">Github</a>
+    <a href="https://e-commerce-webapp-9shb.onrender.com/vinayak.com" class="w-30 px-1 py-2 border-2 border-gray-500 rounded-full  text-sm text-center">Live Demo</a>
+    </div>
+  </div>
+    <!--project 3-->
+  <div class="flex-shrink-0 w-60 h-90 md:w-90 md:h-120 border-2 bg-gray-100 shadow-lg shadow-black rounded-2xl flex flex-col space-y-6 items-center justify-center text-xl font-bold hover:scale-105 hover:shadow-xl transition-all duration-300">
+    <img src="/img/chatbot.png" class="w-40 h-35 md:w-80 md:h-70 rounded-lg">
+    <h1 class="items-center text-lg md:text-xl font-bold text-center">AI Chatbot</h1>
+    <div class="flex flex-col space-y-3 md:flex-row md:space-y-0 md:space-x-6">
+    <a href="https://github.com/Vinayak-v12/AI-Chatbot" class="w-30 px-1 py-2 border-2 border-gray-500  rounded-full text-center text-sm">Github</a>
+    <a href="https://ai-chatbot-skhh.onrender.com/" class="w-30 px-1 py-2 border-2 border-gray-500 rounded-full  text-sm text-center">Live Demo</a>
+    </div>
+  </div>
+   
+     <!--project 4-->
+  <div class="flex-shrink-0 w-60 h-90 md:w-90 md:h-120 border-2 bg-gray-100 shadow-lg shadow-black rounded-2xl flex flex-col space-y-6 items-center justify-center text-xl font-bold hover:scale-105 hover:shadow-xl transition-all duration-300">
+    <img src="/img/home.png" class="w-40 h-18 md:w-80 md:h-34 rounded-lg">
+    <h1 class="items-center text-sm md:text-xl font-bold text-center">Microservices-based To-do App</h1>
+    <p class="text-[7px] md:text-xs text-center p-0 md:p-4">⚠️ Important: Backend services are deployed on Render Free Tier and may be asleep. Open all backend service URLs once to wake them up so that they gets 
+      registerd on eureka server(service registry) before using the frontend. otherwise app wont work properly as expected</p>
+    <div class="flex flex-col space-y-3 md:flex-row md:space-y-0 md:space-x-6">
+    <a href="https://github.com/Vinayak-v12/Microservice-project" class="w-30 px-1 py-2 border-2 border-gray-500  rounded-full text-center text-sm">Github</a>
+    <a href="https://microservice-project-frontend.onrender.com/" class="w-30 px-1 py-2 border-2 border-gray-500 rounded-full  text-sm text-center">Live Demo</a>
+    </div>
+  </div>
+    <!--project 5-->
+  <div class="flex-shrink-0 w-60 h-90 md:w-90 md:h-120 border-2 bg-gray-100 rounded-2xl shadow-lg shadow-black flex flex-col space-y-6 items-center justify-center text-xl font-bold hover:scale-105 hover:shadow-xl transition-all duration-300">
+    <img src="/img/weather.svg" class="w-40 h-35 md:w-80 md:h-70 rounded-lg">
+    <h1 class="items-center text-xl font-bold text-center">Weather App</h1>
+    <div class="flex space-x-6">
+    <a  href="https://github.com/Vinayak-v12/weather-app" class="w-30 px-1 py-2 border-2 border-gray-500  rounded-full text-center text-sm">Github</a>
+    </div>
+  </div>
+    
+  
+</div>
+
+  </section>
+  <!--conatct-->
+  <section id="Contact">
+    <div class="bg-gray-500 max-w-full mt-40 p-20">
+      <div class="flex flex-col items-center space-y-12 md:space-y-0 md:flex-row justify-around ">
+        <div class="text-center">
+        <p class="text-white font-bold text-2xl">Get in touch with me</p>
+        </div>
+        <div class="text-center">
+        <a href="#hero" class="block w-40 px-6 py-3 text-black bg-white border-2 border-gray-500 hover:scale-110 hover:bg-gray-300 transition duration-300 rounded-full">Get started</a>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <footer>
+    <div class="bg-gray-700 p-20 border-2 relative">
+    <div class="max-w-7xl mx-auto flex justify-around items-center ">
+      <div class="flex flex-col space-y-6">
+        <h1 class="font-bold text-xl text-white md:text-3xl">Vinayak</h1>
+        <div class="flex space-x-3">
+        <a href="https://github.com/Vinayak-v12"><img src="/icons/github/github-light.svg" class="w-10 h-10"></a>
+        <a href="mailto:vinayak.120820@gmail.com"><img src="/icons/gmail/gmail.svg" class="w-10 h-10"></a>
+        <a href="https://www.linkedin.com/in/vinayaga-subramaniam-v-993031378/"><img src="/img/linkedinlogo.svg" class="w-10 h-10"></a>
+        </div>
+      </div>
+    <div class="flex flex-col space-y-6">
+        <a href="#about" class="text-sm text-white md:text-xl">About</a>
+        <a href="#Skills" class="text-sm text-white md:text-xl">Skills</a>
+        <a href="#Project" class="text-sm text-white md:text-xl">Projects</a>
+        <a href="#Contact" class="text-sm text-white md:text-xl">Contact</a>
+    </div>
+    </div>
+    <h1 class="text-center absolute bottom-0  left-1/2 transform -translate-x-1/2 font-md text-white">Copyright &#169; 2025 Vinayak. All Rights Reserved.</h1>
+  </div>
+  
+
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
